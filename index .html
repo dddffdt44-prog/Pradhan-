@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<title>Gram Pradhan Official Website</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+html{scroll-behavior:smooth}
+
+/* BACKGROUND */
+body{
+ color:#fff;
+ background:linear-gradient(-45deg,#0d47a1,#c62828,#2e7d32);
+ background-size:400% 400%;
+ animation:bg 12s ease infinite;
+}
+@keyframes bg{
+ 0%{background-position:0% 50%}
+ 50%{background-position:100% 50%}
+ 100%{background-position:0% 50%}
+}
+
+/* HEADER */
+header{
+ position:fixed;
+ top:0;width:100%;
+ background:rgba(0,0,0,.75);
+ padding:12px 20px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ z-index:1000;
+}
+header strong{font-size:16px}
+nav a{
+ color:#fff;
+ margin-left:15px;
+ text-decoration:none;
+ font-size:14px;
+}
+nav a:hover{color:#00ff99}
+
+/* SECTION */
+section{
+ padding:100px 20px;
+ max-width:1100px;
+ margin:auto;
+ opacity:0;
+ transform:translateY(40px);
+ transition:1s;
+}
+section.show{
+ opacity:1;
+ transform:translateY(0);
+}
+h2{text-align:center;margin-bottom:15px}
+p{text-align:justify;line-height:1.8}
+
+/* HOME */
+#home{
+ min-height:100vh;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+}
+.profile{
+ width:160px;height:160px;
+ border-radius:50%;
+ background:#fff;
+ overflow:hidden;
+ border:4px solid #00e676;
+ margin-bottom:10px;
+}
+.profile img{
+ width:100%;
+ height:100%;
+ object-fit:cover;
+}
+.upload-btn{
+ background:#00e676;
+ color:#000;
+ padding:6px 14px;
+ border-radius:20px;
+ font-size:14px;
+ cursor:pointer;
+ margin-bottom:15px;
+}
+
+/* NOTICE */
+.notice{
+ background:rgba(0,0,0,.4);
+ padding:15px;
+ border-left:5px solid #00e676;
+ animation:blink 2s infinite;
+}
+@keyframes blink{
+ 0%{opacity:1}
+ 50%{opacity:.6}
+ 100%{opacity:1}
+}
+
+/* FORMS */
+input,textarea,button{
+ width:100%;
+ padding:10px;
+ margin:8px 0;
+ border:none;
+ border-radius:5px;
+}
+button{
+ background:#00e676;
+ cursor:pointer;
+ font-weight:bold;
+}
+
+/* WHATSAPP */
+.whatsapp{
+ position:fixed;
+ right:20px;bottom:20px;
+ width:60px;height:60px;
+ border-radius:50%;
+ background:#25D366;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-size:28px;
+ color:#fff;
+ text-decoration:none;
+ animation:pulse 1.4s infinite;
+}
+@keyframes pulse{
+ 0%{transform:scale(1)}
+ 50%{transform:scale(1.1)}
+ 100%{transform:scale(1)}
+}
+
+/* FOOTER */
+footer{
+ background:#111;
+ text-align:center;
+ padding:20px;
+ opacity:0;
+ transition:1.5s;
+}
+footer.show{opacity:1}
+
+@media(max-width:768px){
+ nav{display:none}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <strong>Gram Pradhan – Panduwa Bara</strong>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#development">Development</a>
+  <a href="#schemes">Schemes</a>
+  <a href="#notice">Notice</a>
+  <a href="#complaint">Complaint</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<section id="home" class="show">
+ <div class="profile">
+  <img id="profileImg">
+ </div>
+ <label class="upload-btn">
+  📸 Photo Select
+  <input type="file" accept="image/*" hidden onchange="savePhoto(event)">
+ </label>
+
+ <h2>श्री राजू प्रसाद</h2>
+ <h3 style="color:#ffeb3b">ग्राम प्रधान – पंडुवा बारा</h3>
+ <p>
+  ग्राम पंचायत पंडुवा बारा, जनपद प्रयागराज (उत्तर प्रदेश)
+  की आधिकारिक वेबसाइट में आपका स्वागत है।
+ </p>
+</section>
+
+<section id="about">
+ <h2>ग्राम प्रधान के बारे में</h2>
+ <p>
+  श्री राजू प्रसाद एक कर्मठ, ईमानदार एवं जनसेवी ग्राम प्रधान हैं।
+  उनका लक्ष्य ग्राम के समग्र विकास के साथ पारदर्शी प्रशासन है।
+ </p>
+</section>
+
+<section id="development">
+ <h2>ग्राम विकास कार्य</h2>
+ <p>
+  सड़क निर्माण, नाली सफाई, पेयजल व्यवस्था, शिक्षा,
+  स्वच्छ भारत मिशन, महिला सशक्तिकरण
+  जैसे अनेक विकास कार्य पंचायत द्वारा किए जा रहे हैं।
+ </p>
+</section>
+
+<section id="schemes">
+ <h2>सरकारी योजनाएँ</h2>
+ <p>
+  प्रधानमंत्री आवास योजना, उज्ज्वला योजना,
+  आयुष्मान भारत, वृद्धावस्था पेंशन
+  जैसी योजनाओं का लाभ ग्रामवासियों को दिलाया जा रहा है।
+ </p>
+</section>
+
+<section id="notice">
+ <h2>सूचना / नोटिस</h2>
+ <div class="notice">
+  📢 ग्राम सभा की बैठक हर महीने के प्रथम रविवार को होगी।
+ </div>
+</section>
+
+<section id="complaint">
+ <h2>शिकायत / सुझाव</h2>
+ <input placeholder="नाम">
+ <input placeholder="मोबाइल नंबर">
+ <textarea placeholder="अपनी समस्या लिखें"></textarea>
+ <button>Submit</button>
+</section>
+
+<section id="contact">
+ <h2>संपर्क विवरण</h2>
+ <p>
+  ग्राम प्रधान: राजू प्रसाद <br>
+  ग्राम: पंडुवा बारा <br>
+  जिला: प्रयागराज <br>
+  राज्य: उत्तर प्रदेश
+ </p>
+</section>
+
+<footer id="footer">
+ <p>© 2026 Gram Panchayat Panduwa Bara</p>
+ <p>Developed for Public Awareness</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/91XXXXXXXXXX" target="_blank">💬</a>
+
+<script>
+function savePhoto(e){
+ const file=e.target.files[0];
+ if(!file) return;
+ const reader=new FileReader();
+ reader.onload=function(){
+  localStorage.setItem("pradhanPhoto",reader.result);
+  document.getElementById("profileImg").src=reader.result;
+ }
+ reader.readAsDataURL(file);
+}
+
+window.onload=function(){
+ const p=localStorage.getItem("pradhanPhoto");
+ if(p) document.getElementById("profileImg").src=p;
+}
+
+const sections=document.querySelectorAll("section");
+const footer=document.getElementById("footer");
+window.addEventListener("scroll",()=>{
+ sections.forEach(s=>{
+  if(s.getBoundingClientRect().top < window.innerHeight-100){
+   s.classList.add("show");
+  }
+ });
+ if(footer.getBoundingClientRect().top < window.innerHeight){
+  footer.classList.add("show");
+ }
+});
+</script>
+
+</body>
+</html>
